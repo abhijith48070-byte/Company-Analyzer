@@ -34,7 +34,7 @@ def node_fetch(state):
     stock, info = get_company_info(state["ticker"])
     metrics = get_financialmetrics(info)
 
-    print(metrics.keys())   # <-- Add this
+    print(metrics.keys())   
 
     peers = peertickers(metrics["Sector"])
 
